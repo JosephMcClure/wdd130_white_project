@@ -8,8 +8,8 @@ Homepage for client Sam White. Full site, design, and content will be completed 
 
 ## The Planned Pages
 - `index.html` - Home page - Joseph McClure
-- `page1.html` — Assigned child page — Logan Brown
-- `page2.html` — Assigned child page — Ruthwik Veerapthiran
+- `page1.html` - Assigned child page - Logan Brown
+- `page2.html` - Assigned child page - Ruthwik Veerapthiran
 
 ## The Published Site
 The GitHub project link: https://github.com/JosephMcClure/wdd130_white_project
